@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>WEB APP LIBRI - FIREBASE: FIRESTORE</title>
+
+        <link rel="stylesheet" href="styles.css">
+
+    </head>
+
+    <body>
+
+        <h1>WEB APP LIBRI - FIREBASE: FIRESTORE</h1>
+
+        <div class="content">
+
+            <form id="add-book-form">
+
+                <input type="text" name="titulo" id="titulo" placeholder="Digite o titulo do livro aqui">
+                <input type="text" name="autor" id="autor" placeholder="Digite o nome do aqui">
+
+                <button>CADASTRAR</button>
+
+            </form>
+            
+            <ul id="book-list"></ul>
+
+        </div>
+        
+    </body>
+
+    <!-- IMPORT DO SDK DO FIREBASE -->
+    <script src="https://www.gstatic.com/firebasejs/5.0.3/firebase-app.js"></script>
+
+    <!-- IMPORT DO SDK DO FIRESTORE -->
+    <script src="https://www.gstatic.com/firebasejs/5.0.3/firebase-firestore.js"></script>
+
+    <script>
+
+        /* DADOS DE CREDENCIAS DE ACESSO AO FIREBASE */
+        const firebaseConfig = {
+            apiKey: "AIzaSyDxl9n65Kpd_FHk45xbIAvK9lKIo4NZ3tw",
+            authDomain: "app-libri-cristiano-3f417.firebaseapp.com",
+            projectId: "app-libri-cristiano-3f417",
+            storageBucket: "app-libri-cristiano-3f417.firebasestorage.app",
+            messagingSenderId: "849429932061",
+            appId: "1:849429932061:web:30d70101e32044ade67ef4",
+            measurementId: "G-83T5VKN5NG"
+        };
+
+        /* INICIALIZA O FIREBASE NA APLICAÇÃO FRONTEND: */
+        firebase.initializeApp(firebaseConfig);
+
+        /* INICIALIZA A CONEXÃO COM O FIRESTORE NA APLICAÇÃO FRONTEND: */
+        const db = firebase.firestore();
+
+        /* TESTE DE CONEXÃO COM O FIRESTORE: */
+        console.log('TESTE DE CONEXÃO COM O FIRESTORE:');
+        console.log(db);
+
+
+    </script>
+
+    <script src="app.js"></script>
+
+</html>
